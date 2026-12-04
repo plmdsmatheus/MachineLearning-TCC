@@ -3,3 +3,6 @@ venv
 final_dataset.csv
 dataset_filtrado1.csv
 dataset_padronizado.csv
+
+# Configurações da IDE
+.idea/
